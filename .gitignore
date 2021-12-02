@@ -1,0 +1,5 @@
+.bloop/
+.direnv/
+.metals/
+.vscode/
+out/
